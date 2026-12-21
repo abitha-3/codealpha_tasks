@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abith - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a class="logo" href="#home"></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Abitha A</h1>
+        <h2>Web Developer</h2>
+        <p>I create simple, responsive websites with clean designs and useful features.</p>
+        <a class="button" href="#projects">View My Work</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am an aspiring web developer who enjoys building user-friendly websites. I am always learning new technologies and improving my skills.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Git &amp; GitHub</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="project">
+          <h3>Portfolio Website</h3>
+          <p>A personal responsive website built with HTML, CSS and JavaScript.</p>
+        </article>
+        <article class="project">
+          <h3>Task Manager</h3>
+          <p>A simple web app for adding, completing and deleting tasks.</p>
+        </article>
+        <article class="project">
+          <h3>Weather App</h3>
+          <p>A clean weather interface that displays live location forecasts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume">
+      <h2>Resume</h2>
+      <p>Download a copy of my resume to learn more about my experience and education.</p>
+      <button class="button" id="print-resume" type="button">Print / Save Resume</button>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button class="button" type="submit">Send Message</button>
+        <p id="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Abith. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

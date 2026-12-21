@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f7f8f5;
+  line-height: 1.6;
+}
+
+nav {
+  height: 70px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: #1b5e48;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #333;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #1b5e48;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 80px 8%;
+}
+
+.hero {
+  max-width: none;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  background: #dfeadd;
+}
+
+.hero div {
+  max-width: 1100px;
+  width: 100%;
+  margin: auto;
+  padding: 0 8%;
+}
+
+.hello {
+  margin-bottom: 5px;
+  color: #1b5e48;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0;
+  color: #1b5e48;
+  font-size: 64px;
+}
+
+.hero h2 {
+  margin: 5px 0 15px;
+}
+
+.hero p {
+  max-width: 540px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  background: #1b5e48;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #134737;
+}
+
+h2 {
+  color: #1b5e48;
+  margin-top: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card,
+.project {
+  padding: 24px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.project h3 {
+  color: #1b5e48;
+  margin-top: 0;
+}
+
+.resume {
+  max-width: none;
+  background: #dfeadd;
+  text-align: center;
+}
+
+.resume p {
+  max-width: 600px;
+  margin: 10px auto 20px;
+}
+
+form {
+  max-width: 600px;
+  display: grid;
+  gap: 12px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+#form-status {
+  color: #1b5e48;
+  min-height: 24px;
+}
+
+footer {
+  padding: 24px;
+  background: #17382e;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  nav {
+    height: auto;
+    padding: 15px 5%;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  section {
+    padding: 60px 5%;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

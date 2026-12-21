@@ -1,0 +1,222 @@
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 20px 50px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #84aec6, #a4b7b9);
+}
+
+h1 {
+    margin: 0 0 18px;
+    color: #1f0441;
+    font-size: clamp(28px, 4vw, 42px);
+    text-align: center;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.filter {
+    min-width: 82px;
+    padding: 9px 16px;
+    border: 2px solid rgba(31, 4, 65, 0.18);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.72);
+    color: #1f0441;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.filter:hover,
+.filter.active {
+    background: #1f0441;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 220px));
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.gallery figure {
+    margin: 0;
+    overflow: hidden;
+    border: 3px solid white;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 8px 20px rgba(31, 41, 55, 0.16);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, opacity 0.28s ease;
+}
+
+.gallery figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(31, 41, 55, 0.24);
+}
+
+.gallery figure.hidden {
+    display: none;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+    cursor: zoom-in;
+    display: block;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.gallery figure:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.05) saturate(1.08);
+}
+
+.gallery figcaption {
+    padding: 10px 8px 12px;
+    color: #1d0c50;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.9);
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+#lightbox.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+#lightbox-img {
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 8px;
+    transform: scale(0.96);
+    transition: transform 0.25s ease;
+}
+
+#lightbox.open #lightbox-img {
+    transform: scale(1);
+}
+
+.close {
+    position: fixed;
+    top: 18px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: white;
+    color: black;
+    font-size: 30px;
+    line-height: 44px;
+    cursor: pointer;
+}
+
+.nav-button {
+    position: fixed;
+    top: 50%;
+    width: 52px;
+    height: 52px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    color: #1f0441;
+    font-size: 38px;
+    line-height: 48px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.prev {
+    left: 24px;
+}
+
+.next {
+    right: 24px;
+}
+
+#lightbox-caption {
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    max-width: calc(100% - 40px);
+    margin: 0;
+    color: white;
+    font-size: clamp(14px, 2vw, 18px);
+    font-weight: bold;
+    text-align: center;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 820px) {
+    .gallery {
+        grid-template-columns: repeat(3, minmax(0, 220px));
+    }
+}
+
+@media (max-width: 620px) {
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #lightbox {
+        padding: 18px;
+    }
+
+    #lightbox-img {
+        max-width: calc(100vw - 36px);
+        max-height: 72vh;
+    }
+
+    .nav-button {
+        top: auto;
+        bottom: 64px;
+        width: 46px;
+        height: 46px;
+        font-size: 32px;
+        line-height: 42px;
+    }
+
+    .prev {
+        left: calc(50% - 58px);
+    }
+
+    .next {
+        right: calc(50% - 58px);
+    }
+}
+
+@media (max-width: 380px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}

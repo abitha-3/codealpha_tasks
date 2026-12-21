@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>My Favourite Films Gallery</h1>
+
+        <div class="filters" aria-label="Filter gallery">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="romance">Romance</button>
+            <button class="filter" type="button" data-filter="drama">Drama</button>
+            <button class="filter" type="button" data-filter="classic">Classic</button>
+        </div>
+
+        <div class="gallery">
+        <figure data-category="romance">
+            <img src="pic 1.jpg" alt="Vinnai Thaandi Varuvaya">
+            <figcaption>Vinnai Thaandi Varuvaya</figcaption>
+        </figure>
+        <figure data-category="romance drama">
+            <img src="pic 2.webp" alt="96">
+            <figcaption>96</figcaption>
+        </figure>
+        <figure data-category="romance drama">
+            <img src="pic 3.jpg" alt="7G Rainbow Colony">
+            <figcaption>7G Rainbow Colony</figcaption>
+        </figure>
+        <figure data-category="romance drama">
+            <img src="pic 4.jpg" alt="3">
+            <figcaption>3</figcaption>
+        </figure>
+        <figure data-category="romance">
+            <img src="pic 5.jpeg" alt="Lover">
+            <figcaption>Lover</figcaption>
+        </figure>
+        <figure data-category="romance classic">
+            <img src="pic 6.jpg" alt="Jillunu oru Kaadhal">
+            <figcaption>Jillunu oru Kaadhal</figcaption>
+        </figure>
+        <figure data-category="romance drama">
+            <img src="pic 7.webp" alt="Vaaranam Aayiram">
+            <figcaption>Vaaranam Aayiram</figcaption>
+        </figure>
+        <figure data-category="romance drama classic">
+            <img src="pic 8.webp" alt="Sita Ramam">
+            <figcaption>Sita Ramam</figcaption>
+        </figure>
+        <figure data-category="romance classic">
+            <img src="pic 9.webp" alt="Alaipauthey">
+            <figcaption>Alaipauthey</figcaption>
+        </figure>
+        <figure data-category="romance classic drama">
+            <img src="pic 10.avif" alt="Mouna Raagam">
+            <figcaption>Mouna Raagam</figcaption>
+        </figure>
+        <figure data-category="romance drama">
+            <img src="pic 11.webp" alt="Neethane En Ponvasantham">
+            <figcaption>Neethane En Ponvasantham</figcaption>
+        </figure>
+        <figure data-category="romance">
+            <img src="pic12.webp" alt="SMS">
+            <figcaption>SMS</figcaption>
+        </figure>
+        </div>
+    </main>
+
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+        <button class="close" type="button" aria-label="Close enlarged image">&times;</button>
+        <button class="nav-button prev" type="button" aria-label="Previous image">&#8249;</button>
+        <img id="lightbox-img" src="" alt="Enlarged gallery image">
+        <button class="nav-button next" type="button" aria-label="Next image">&#8250;</button>
+        <p id="lightbox-caption" aria-live="polite"></p>
+    </div>
+</body>
+</html>
